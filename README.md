@@ -1,10 +1,5 @@
 # ☁️ AWS Solutions Architect Associate — Study Notes
 
-> Comprehensive, exam-focused notes for the **AWS Certified Solutions Architect – Associate (SAA-C03)** exam.
-> Covering every major service domain with concise explanations, comparison tables, and architecture patterns.
-
----
-
 ## 📖 About
 
 These notes were written while studying for the AWS SAA-C03 certification. They are structured to mirror the official exam domains and are optimized for **quick review and active recall** — not passive reading.
@@ -13,8 +8,6 @@ These notes were written while studying for the AWS SAA-C03 certification. They 
 - ~50 topic files covering every exam domain
 - A [CheatSheet](notes/CheatSheet.md) with key numbers, comparisons, and decision tables
 - A [master index](notes/AWS%20Solutions%20Architect%20Index.md) linking every subtopic
-- Architecture diagrams and real-world patterns
-- Direct comparisons between similar services (e.g. RDS vs Aurora vs DynamoDB)
 
 > **Best viewed in [Obsidian](https://obsidian.md/)** — notes use wiki-links (`[[Service]]`) that render as clickable navigation inside Obsidian. They also work as plain Markdown in any viewer.
 
@@ -126,43 +119,5 @@ These notes were written while studying for the AWS SAA-C03 certification. They 
 | 📋 [CheatSheet](notes/CheatSheet.md) | Key numbers, comparison tables, and exam traps — start here for last-minute review |
 | 🗺️ [Master Index](notes/AWS%20Solutions%20Architect%20Index.md) | Full topic tree linking every subtopic across all notes |
 
----
-
-## 🎯 Exam Domains Covered
-
-The AWS SAA-C03 exam covers four domains. Here's how these notes map to them:
-
-| Exam Domain | Weight | Notes Coverage |
-|-------------|--------|----------------|
-| Design Resilient Architectures | ~30% | ELB, ASG, RDS Multi-AZ, Aurora, Route53, Disaster Recovery |
-| Design High-Performing Architectures | ~28% | EC2, S3, CloudFront, ElastiCache, DynamoDB DAX, Kinesis |
-| Design Secure Applications | ~24% | IAM, KMS, Shield, WAF, VPC, Security Groups, CloudTrail |
-| Design Cost-Optimized Architectures | ~18% | S3 Storage Classes, Spot Instances, Reserved Capacity, Serverless |
-
----
-
-## 🚀 How to Use These Notes
-
-**Option 1 — Obsidian (Recommended)**
-1. Clone this repo
-2. Open Obsidian → `Open folder as vault` → select the `notes/` folder
-3. Navigate using wiki-links and the graph view
-
-**Option 2 — GitHub / any Markdown viewer**
-- Browse files directly — all links in the index above work on GitHub
-- Start with the [CheatSheet](notes/CheatSheet.md) for a structured overview
-
-**Suggested study flow:**
-1. Read each service note once for understanding
-2. Use the CheatSheet for active recall and comparison drilling
-3. Focus on the comparison tables (services that seem similar are common exam traps)
-
----
-
-## 📝 License
-
-These notes are shared freely for educational use. Feel free to fork, adapt, and share.
-
----
 
 *Made while grinding for the AWS SAA-C03. Good luck on your exam!* ☁️
